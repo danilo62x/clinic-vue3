@@ -1,0 +1,437 @@
+{
+  "brand": "Vitalis Clinic",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "theme": "Theme",
+    "language": "Language",
+    "back": "Back",
+    "viewAll": "View all",
+    "showing": "Showing {from}–{to} of {total}"
+  },
+  "nav": {
+    "specialties": "Specialties",
+    "doctors": "Our doctors",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "bookAppointment": "Book appointment",
+    "dashboard": "Dashboard"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Humanized care and telemedicine",
+      "title": "Complete care for you and your family",
+      "subtitle": "In-person and telemedicine visits, electronic medical records and lab results in one place. Book your appointment in minutes.",
+      "ctaPrimary": "Book appointment",
+      "ctaSecondary": "View specialties",
+      "note": "We accept major insurance plans and private pay."
+    },
+    "stats": {
+      "specialties": "Specialties",
+      "doctors": "Doctors",
+      "patients": "Patients served",
+      "rating": "Rating"
+    },
+    "specialties": {
+      "title": "Our specialties",
+      "subtitle": "Qualified professionals across many fields of medicine.",
+      "viewAll": "View all specialties"
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "From booking to care in three steps.",
+      "steps": {
+        "s1": { "title": "Choose a specialty", "desc": "Pick the field and the right professional for your case." },
+        "s2": { "title": "Book online", "desc": "Choose in-person or telemedicine at the time you prefer." },
+        "s3": { "title": "Get care", "desc": "Receive care and track prescriptions and exams in the portal." }
+      }
+    },
+    "doctors": {
+      "title": "Meet our medical team",
+      "subtitle": "Experienced physicians dedicated to your well-being."
+    },
+    "insurances": {
+      "title": "Accepted insurance plans"
+    },
+    "cta": {
+      "title": "Ready to take care of your health?",
+      "subtitle": "Book your appointment now with a team ready to help you.",
+      "button": "Book appointment"
+    },
+    "contactInfo": {
+      "address": "Av. Paulista, 1500 — São Paulo, SP",
+      "phone": "+55 11 4000-2000",
+      "hours": "Mon–Fri, 7am to 7pm"
+    },
+    "footer": {
+      "tagline": "Multispecialty clinic with electronic records and telemedicine.",
+      "navTitle": "Navigation",
+      "accessTitle": "Access",
+      "rights": "All rights reserved.",
+      "privacy": "Privacy",
+      "docs": "Documentation",
+      "help": "Help"
+    }
+  },
+  "about": {
+    "title": "About Vitalis Clinic",
+    "intro": "For over 15 years caring for families with technology, warmth and clinical excellence.",
+    "missionTitle": "Mission",
+    "mission": "To deliver quality, accessible and humanized medical care focused on prevention and well-being.",
+    "visionTitle": "Vision",
+    "vision": "To be a reference in comprehensive health care, blending technology and the doctor-patient relationship.",
+    "valuesTitle": "Our values",
+    "values": {
+      "care": { "title": "Care", "desc": "Person-centered care with empathy and attention." },
+      "safety": { "title": "Safety", "desc": "Strict protocols and protection of patient data." },
+      "expertise": { "title": "Excellence", "desc": "Qualified team and continuous medical education." },
+      "access": { "title": "Access", "desc": "Telemedicine and online booking for more convenience." }
+    },
+    "ctaTitle": "Let's take care of your health together",
+    "ctaButton": "Contact us"
+  },
+  "specialties": {
+    "title": "Specialties",
+    "subtitle": "Find the right care for every need.",
+    "doctorCount": "{count} professionals",
+    "items": {
+      "cardiology": { "name": "Cardiology", "desc": "Diagnosis and treatment of heart and circulatory diseases." },
+      "pediatrics": { "name": "Pediatrics", "desc": "Health and development monitoring for children and teens." },
+      "dermatology": { "name": "Dermatology", "desc": "Skin, hair and nail care, clinical and aesthetic." },
+      "orthopedics": { "name": "Orthopedics", "desc": "Bones, joints, muscles and sports medicine." },
+      "gynecology": { "name": "Gynecology", "desc": "Women's health, prevention and gynecological follow-up." },
+      "neurology": { "name": "Neurology", "desc": "Diagnosis and treatment of nervous system disorders." },
+      "general": { "name": "General Practice", "desc": "Comprehensive care, prevention and family medicine." },
+      "endocrinology": { "name": "Endocrinology", "desc": "Diabetes, thyroid and hormonal and metabolic disorders." }
+    }
+  },
+  "doctors": {
+    "title": "Our doctors",
+    "subtitle": "Experienced professionals ready to care for you.",
+    "all": "All"
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Questions, scheduling or insurance? Our team replies fast.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending...",
+      "success": "Message sent! We'll get back to you soon.",
+      "errors": {
+        "name": "Enter your name",
+        "email": "Invalid email",
+        "subject": "Enter a subject",
+        "message": "Message too short"
+      }
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "addressValue": "Av. Paulista, 1500 — São Paulo, SP",
+      "hours": "Hours",
+      "hoursValue": "Mon–Fri, 7am to 7pm"
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to access the clinic portal.",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Sign up to book and track your visits.",
+    "forgotTitle": "Reset password",
+    "forgotSubtitle": "We'll send a reset link to your email.",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "forgotCta": "Send link",
+    "loggingIn": "Signing in...",
+    "registering": "Creating...",
+    "sending": "Sending...",
+    "loginSuccess": "Signed in successfully!",
+    "registerSuccess": "Account created! Welcome to Vitalis Clinic.",
+    "forgotSuccess": "Link sent! Check your email.",
+    "loginError": "Invalid credentials. Please try again.",
+    "noAccount": "No account?",
+    "hasAccount": "Already have an account?",
+    "backToLogin": "Back to sign in",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email/password works.",
+    "agree": "I agree to the Terms and Privacy Policy",
+    "errors": {
+      "agree": "You must accept the terms"
+    }
+  },
+  "appNav": {
+    "main": "Main",
+    "clinical": "Clinical",
+    "system": "System",
+    "dashboard": "Dashboard",
+    "agenda": "Schedule",
+    "patients": "Patients",
+    "prescriptions": "Prescriptions",
+    "exams": "Exams",
+    "settings": "Settings",
+    "logout": "Sign out",
+    "searchPlaceholder": "Search patients, exams...",
+    "collapse": "Collapse",
+    "notifications": "Notifications",
+    "proTitle": "Today's schedule",
+    "proDesc": "See your appointments",
+    "viewAgenda": "View schedule"
+  },
+  "notifications": {
+    "examResult": "Exam result available: {name}",
+    "newAppointment": "New appointment booked: {name}",
+    "telemedicine": "Teleconsultation soon: {name}"
+  },
+  "appointments": {
+    "types": {
+      "in_person": "In person",
+      "telemedicine": "Telemedicine"
+    },
+    "statuses": {
+      "scheduled": "Scheduled",
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {name}",
+    "kpis": {
+      "appointmentsToday": "Appointments today",
+      "appointmentsWeek": "Appointments this week",
+      "activePatients": "Active patients",
+      "occupancy": "Occupancy rate",
+      "revenue": "Monthly revenue"
+    },
+    "appointmentsTitle": "Appointments over time",
+    "bySpecialtyTitle": "By specialty",
+    "upcomingTitle": "Upcoming appointments",
+    "pendingExamsTitle": "Pending exams",
+    "noPendingExams": "No pending exams 🎉",
+    "totalPatients": "Total patients",
+    "pendingExamsCount": "Pending exams",
+    "revenueMonth": "Revenue (month)"
+  },
+  "agenda": {
+    "title": "Schedule",
+    "subtitle": "Today's and this week's appointments.",
+    "views": { "today": "Today", "week": "Week" },
+    "searchPlaceholder": "Search patient or reason",
+    "filters": {
+      "allStatuses": "All statuses",
+      "allTypes": "All types"
+    },
+    "record": "Record",
+    "start": "Start",
+    "started": "Consultation started",
+    "empty": "No appointments",
+    "emptyDesc": "There are no appointments for the selected period."
+  },
+  "patients": {
+    "title": "Patients",
+    "subtitle": "Search and manage your patient base.",
+    "searchPlaceholder": "Search by name, email or insurance",
+    "openRecord": "Open record",
+    "ageYears": "{count} yrs",
+    "conditionsCount": "{count} conditions",
+    "sexes": { "male": "Male", "female": "Female" },
+    "columns": {
+      "name": "Patient",
+      "age": "Age",
+      "insurance": "Insurance",
+      "bloodType": "Blood type",
+      "allergies": "Allergies"
+    },
+    "filters": {
+      "allSexes": "All sexes",
+      "allInsurances": "All insurances",
+      "withAllergies": "With allergies"
+    }
+  },
+  "record": {
+    "title": "Medical record",
+    "notFound": "Patient not found",
+    "allergyAlert": "Allergies",
+    "noAllergies": "No known allergies",
+    "currentMedications": "Current medications",
+    "vitalsTitle": "Vital signs",
+    "tabs": {
+      "evolution": "Evolution",
+      "prescription": "Prescription",
+      "exams": "Exams"
+    },
+    "timeline": {
+      "title": "Evolution history",
+      "empty": "No evolutions recorded",
+      "emptyDesc": "Saved evolutions will appear here in chronological order."
+    }
+  },
+  "evolution": {
+    "newTitle": "New evolution",
+    "anamnesis": "Anamnesis / Complaint",
+    "physicalExam": "Physical exam",
+    "hypothesis": "Diagnostic hypothesis",
+    "cid": "ICD-10",
+    "conduct": "Plan",
+    "anamnesisPlaceholder": "Chief complaint, history of present illness...",
+    "physicalExamPlaceholder": "Physical exam findings, vital signs...",
+    "hypothesisPlaceholder": "e.g. Systemic arterial hypertension",
+    "conductPlaceholder": "Plan, prescriptions, guidance and follow-up...",
+    "save": "Save evolution",
+    "saved": "Evolution saved successfully",
+    "draftHint": "Draft saved automatically.",
+    "errors": {
+      "anamnesis": "Enter the anamnesis",
+      "hypothesis": "Enter the diagnostic hypothesis",
+      "conduct": "Enter the plan"
+    }
+  },
+  "vitals": {
+    "bloodPressure": "Blood pressure",
+    "heartRate": "Heart rate",
+    "temperature": "Temperature",
+    "oxygen": "Oxygen",
+    "weight": "Weight",
+    "bmi": "BMI"
+  },
+  "prescriptions": {
+    "title": "Prescriptions",
+    "subtitle": "Prescription history and new prescription.",
+    "new": "New prescription",
+    "newTitle": "New prescription",
+    "created": "Prescription created successfully",
+    "empty": "No prescriptions",
+    "emptyDesc": "Issued prescriptions will appear here.",
+    "searchPlaceholder": "Search by patient or drug",
+    "selectPrompt": "Select a prescription",
+    "openRecord": "open record",
+    "print": "Print",
+    "addDrug": "Add drug",
+    "drugCount": "{count} drugs",
+    "forPatient": "New prescription for:",
+    "fields": {
+      "drug": "Drug",
+      "dosage": "Dosage",
+      "duration": "Duration",
+      "notes": "Notes",
+      "notesPlaceholder": "Additional guidance for the patient..."
+    },
+    "errors": {
+      "empty": "Add at least one drug"
+    }
+  },
+  "exams": {
+    "title": "Exams",
+    "subtitle": "Requested exams and results.",
+    "request": "Request exam",
+    "requestTitle": "Request exam",
+    "resultTitle": "Attach result",
+    "requested_": "Exam requested",
+    "resultAdded": "Result attached successfully",
+    "empty": "No exams",
+    "emptyDesc": "Requested exams and results will appear here.",
+    "addResult": "Attach result",
+    "markCollected": "Mark as collected",
+    "attachment": "Attachment",
+    "statuses": {
+      "requested": "Requested",
+      "collected": "Collected",
+      "result": "Result"
+    },
+    "categories": {
+      "laboratory": "Laboratory",
+      "imaging": "Imaging"
+    },
+    "columns": {
+      "patient": "Patient",
+      "exam": "Exam",
+      "date": "Date",
+      "status": "Status"
+    },
+    "filters": {
+      "allStatuses": "All statuses",
+      "allCategories": "All categories"
+    },
+    "fields": {
+      "name": "Exam name",
+      "category": "Category",
+      "result": "Result",
+      "resultPlaceholder": "Describe the exam result...",
+      "attachHint": "Drag a file or click to attach (mock)"
+    },
+    "errors": {
+      "name": "Enter the exam name",
+      "result": "Enter the result"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, the clinic and notifications.",
+    "tabs": {
+      "profile": "Profile",
+      "clinic": "Clinic",
+      "notifications": "Notifications"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "crm": "License #",
+      "role": "Role",
+      "changePhoto": "Change photo",
+      "save": "Save changes",
+      "saved": "Profile updated"
+    },
+    "clinic": {
+      "name": "Clinic name",
+      "cnpj": "Tax ID",
+      "phone": "Phone",
+      "address": "Address",
+      "saved": "Clinic details updated"
+    },
+    "notifications": {
+      "appointments": "Appointments",
+      "appointmentsDesc": "Alerts for new appointments and cancellations.",
+      "examResults": "Exam results",
+      "examResultsDesc": "Notify when a result becomes available.",
+      "telemedicine": "Telemedicine",
+      "telemedicineDesc": "Reminders for scheduled teleconsultations.",
+      "email": "Email notifications",
+      "emailDesc": "Receive summaries and alerts by email.",
+      "saved": "Preferences saved"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist or was moved.",
+    "home": "Back home",
+    "dashboard": "Go to dashboard"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience and analyze traffic.",
+    "policy": "Privacy Policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

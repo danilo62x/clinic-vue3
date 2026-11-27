@@ -1,0 +1,437 @@
+{
+  "brand": "Clínica Vitalis",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Nenhum resultado encontrado",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "loading": "Carregando...",
+    "theme": "Tema",
+    "language": "Idioma",
+    "back": "Voltar",
+    "viewAll": "Ver tudo",
+    "showing": "Mostrando {from}–{to} de {total}"
+  },
+  "nav": {
+    "specialties": "Especialidades",
+    "doctors": "Corpo clínico",
+    "about": "Sobre",
+    "contact": "Contato",
+    "login": "Entrar",
+    "bookAppointment": "Agendar consulta",
+    "dashboard": "Painel"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Atendimento humanizado e telemedicina",
+      "title": "Cuidado completo para você e sua família",
+      "subtitle": "Consultas presenciais e por telemedicina, prontuário eletrônico e resultados de exames em um só lugar. Marque sua consulta em minutos.",
+      "ctaPrimary": "Agendar consulta",
+      "ctaSecondary": "Ver especialidades",
+      "note": "Atendemos os principais convênios e particular."
+    },
+    "stats": {
+      "specialties": "Especialidades",
+      "doctors": "Médicos",
+      "patients": "Pacientes atendidos",
+      "rating": "Avaliação"
+    },
+    "specialties": {
+      "title": "Nossas especialidades",
+      "subtitle": "Profissionais qualificados em diversas áreas da medicina.",
+      "viewAll": "Ver todas as especialidades"
+    },
+    "how": {
+      "title": "Como funciona",
+      "subtitle": "Do agendamento ao atendimento em três passos.",
+      "steps": {
+        "s1": { "title": "Escolha a especialidade", "desc": "Selecione a área e o profissional ideal para o seu caso." },
+        "s2": { "title": "Agende online", "desc": "Escolha presencial ou telemedicina no horário que preferir." },
+        "s3": { "title": "Seja atendido", "desc": "Receba o atendimento e acompanhe prescrições e exames pelo portal." }
+      }
+    },
+    "doctors": {
+      "title": "Conheça nosso corpo clínico",
+      "subtitle": "Equipe médica experiente e dedicada ao seu bem-estar."
+    },
+    "insurances": {
+      "title": "Convênios atendidos"
+    },
+    "cta": {
+      "title": "Pronto para cuidar da sua saúde?",
+      "subtitle": "Agende sua consulta agora e conte com uma equipe pronta para te atender.",
+      "button": "Agendar consulta"
+    },
+    "contactInfo": {
+      "address": "Av. Paulista, 1500 — São Paulo, SP",
+      "phone": "+55 11 4000-2000",
+      "hours": "Seg a Sex, 7h às 19h"
+    },
+    "footer": {
+      "tagline": "Clínica multiespecialidades com prontuário eletrônico e telemedicina.",
+      "navTitle": "Navegação",
+      "accessTitle": "Acesso",
+      "rights": "Todos os direitos reservados.",
+      "privacy": "Privacidade",
+      "docs": "Documentação",
+      "help": "Ajuda"
+    }
+  },
+  "about": {
+    "title": "Sobre a Clínica Vitalis",
+    "intro": "Há mais de 15 anos cuidando da saúde das famílias com tecnologia, acolhimento e excelência clínica.",
+    "missionTitle": "Missão",
+    "mission": "Oferecer atendimento médico de qualidade, acessível e humanizado, com foco na prevenção e no bem-estar.",
+    "visionTitle": "Visão",
+    "vision": "Ser referência em cuidado integral à saúde, unindo tecnologia e relação médico-paciente.",
+    "valuesTitle": "Nossos valores",
+    "values": {
+      "care": { "title": "Cuidado", "desc": "Atendimento centrado na pessoa, com empatia e atenção." },
+      "safety": { "title": "Segurança", "desc": "Protocolos rigorosos e proteção dos dados do paciente." },
+      "expertise": { "title": "Excelência", "desc": "Equipe qualificada e atualização médica contínua." },
+      "access": { "title": "Acesso", "desc": "Telemedicina e agendamento online para mais comodidade." }
+    },
+    "ctaTitle": "Vamos cuidar da sua saúde juntos",
+    "ctaButton": "Fale conosco"
+  },
+  "specialties": {
+    "title": "Especialidades",
+    "subtitle": "Encontre o cuidado certo para cada necessidade.",
+    "doctorCount": "{count} profissionais",
+    "items": {
+      "cardiology": { "name": "Cardiologia", "desc": "Diagnóstico e tratamento de doenças do coração e do sistema circulatório." },
+      "pediatrics": { "name": "Pediatria", "desc": "Acompanhamento da saúde e do desenvolvimento de crianças e adolescentes." },
+      "dermatology": { "name": "Dermatologia", "desc": "Cuidados com a pele, cabelos e unhas, clínico e estético." },
+      "orthopedics": { "name": "Ortopedia", "desc": "Tratamento de ossos, articulações, músculos e medicina esportiva." },
+      "gynecology": { "name": "Ginecologia", "desc": "Saúde da mulher, prevenção e acompanhamento ginecológico." },
+      "neurology": { "name": "Neurologia", "desc": "Diagnóstico e tratamento de doenças do sistema nervoso." },
+      "general": { "name": "Clínica Geral", "desc": "Atendimento integral, prevenção e medicina de família." },
+      "endocrinology": { "name": "Endocrinologia", "desc": "Diabetes, tireoide e distúrbios hormonais e metabólicos." }
+    }
+  },
+  "doctors": {
+    "title": "Corpo clínico",
+    "subtitle": "Profissionais experientes prontos para cuidar de você.",
+    "all": "Todos"
+  },
+  "contact": {
+    "title": "Fale com a gente",
+    "subtitle": "Dúvidas, agendamentos ou convênios? Nossa equipe responde rápido.",
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "send": "Enviar mensagem",
+      "sending": "Enviando...",
+      "success": "Mensagem enviada! Retornaremos em breve.",
+      "errors": {
+        "name": "Informe seu nome",
+        "email": "E-mail inválido",
+        "subject": "Informe um assunto",
+        "message": "Mensagem muito curta"
+      }
+    },
+    "info": {
+      "email": "E-mail",
+      "phone": "Telefone",
+      "address": "Endereço",
+      "addressValue": "Av. Paulista, 1500 — São Paulo, SP",
+      "hours": "Horário",
+      "hoursValue": "Seg a Sex, 7h às 19h"
+    }
+  },
+  "auth": {
+    "loginTitle": "Bem-vindo de volta",
+    "loginSubtitle": "Entre para acessar o portal da clínica.",
+    "registerTitle": "Crie sua conta",
+    "registerSubtitle": "Cadastre-se para agendar e acompanhar seus atendimentos.",
+    "forgotTitle": "Recuperar senha",
+    "forgotSubtitle": "Enviaremos um link de redefinição para seu e-mail.",
+    "name": "Nome completo",
+    "email": "E-mail",
+    "password": "Senha",
+    "remember": "Lembrar de mim",
+    "forgot": "Esqueceu a senha?",
+    "loginCta": "Entrar",
+    "registerCta": "Criar conta",
+    "forgotCta": "Enviar link",
+    "loggingIn": "Entrando...",
+    "registering": "Criando...",
+    "sending": "Enviando...",
+    "loginSuccess": "Login realizado com sucesso!",
+    "registerSuccess": "Conta criada! Bem-vindo à Clínica Vitalis.",
+    "forgotSuccess": "Link enviado! Verifique seu e-mail.",
+    "loginError": "Credenciais inválidas. Tente novamente.",
+    "noAccount": "Não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "backToLogin": "Voltar para o login",
+    "demoTitle": "Conta demo",
+    "demoHint": "Qualquer e-mail/senha funciona.",
+    "agree": "Concordo com os Termos e a Política de Privacidade",
+    "errors": {
+      "agree": "Você precisa aceitar os termos"
+    }
+  },
+  "appNav": {
+    "main": "Principal",
+    "clinical": "Clínico",
+    "system": "Sistema",
+    "dashboard": "Painel",
+    "agenda": "Agenda",
+    "patients": "Pacientes",
+    "prescriptions": "Prescrições",
+    "exams": "Exames",
+    "settings": "Configurações",
+    "logout": "Sair",
+    "searchPlaceholder": "Buscar pacientes, exames...",
+    "collapse": "Recolher",
+    "notifications": "Notificações",
+    "proTitle": "Agenda do dia",
+    "proDesc": "Veja suas consultas",
+    "viewAgenda": "Ver agenda"
+  },
+  "notifications": {
+    "examResult": "Resultado de exame disponível: {name}",
+    "newAppointment": "Nova consulta agendada: {name}",
+    "telemedicine": "Teleconsulta em breve: {name}"
+  },
+  "appointments": {
+    "types": {
+      "in_person": "Presencial",
+      "telemedicine": "Telemedicina"
+    },
+    "statuses": {
+      "scheduled": "Agendada",
+      "in_progress": "Em atendimento",
+      "completed": "Concluída",
+      "cancelled": "Cancelada"
+    }
+  },
+  "dashboard": {
+    "title": "Painel",
+    "welcome": "Bem-vindo(a), {name}",
+    "kpis": {
+      "appointmentsToday": "Consultas hoje",
+      "appointmentsWeek": "Consultas na semana",
+      "activePatients": "Pacientes ativos",
+      "occupancy": "Taxa de ocupação",
+      "revenue": "Receita do mês"
+    },
+    "appointmentsTitle": "Consultas por período",
+    "bySpecialtyTitle": "Por especialidade",
+    "upcomingTitle": "Próximas consultas",
+    "pendingExamsTitle": "Exames pendentes",
+    "noPendingExams": "Nenhum exame pendente 🎉",
+    "totalPatients": "Total de pacientes",
+    "pendingExamsCount": "Exames pendentes",
+    "revenueMonth": "Receita (mês)"
+  },
+  "agenda": {
+    "title": "Agenda",
+    "subtitle": "Consultas do dia e da semana.",
+    "views": { "today": "Hoje", "week": "Semana" },
+    "searchPlaceholder": "Buscar paciente ou motivo",
+    "filters": {
+      "allStatuses": "Todos os status",
+      "allTypes": "Todos os tipos"
+    },
+    "record": "Prontuário",
+    "start": "Iniciar",
+    "started": "Atendimento iniciado",
+    "empty": "Nenhuma consulta",
+    "emptyDesc": "Não há consultas para o período selecionado."
+  },
+  "patients": {
+    "title": "Pacientes",
+    "subtitle": "Busque e gerencie a base de pacientes.",
+    "searchPlaceholder": "Buscar por nome, e-mail ou convênio",
+    "openRecord": "Abrir prontuário",
+    "ageYears": "{count} anos",
+    "conditionsCount": "{count} condições",
+    "sexes": { "male": "Masculino", "female": "Feminino" },
+    "columns": {
+      "name": "Paciente",
+      "age": "Idade",
+      "insurance": "Convênio",
+      "bloodType": "Tipo sanguíneo",
+      "allergies": "Alergias"
+    },
+    "filters": {
+      "allSexes": "Todos os sexos",
+      "allInsurances": "Todos os convênios",
+      "withAllergies": "Com alergias"
+    }
+  },
+  "record": {
+    "title": "Prontuário",
+    "notFound": "Paciente não encontrado",
+    "allergyAlert": "Alergias",
+    "noAllergies": "Sem alergias conhecidas",
+    "currentMedications": "Medicações em uso",
+    "vitalsTitle": "Sinais vitais",
+    "tabs": {
+      "evolution": "Evolução",
+      "prescription": "Prescrição",
+      "exams": "Exames"
+    },
+    "timeline": {
+      "title": "Histórico de evoluções",
+      "empty": "Nenhuma evolução registrada",
+      "emptyDesc": "As evoluções salvas aparecerão aqui em ordem cronológica."
+    }
+  },
+  "evolution": {
+    "newTitle": "Nova evolução",
+    "anamnesis": "Anamnese / Queixa",
+    "physicalExam": "Exame físico",
+    "hypothesis": "Hipótese diagnóstica",
+    "cid": "CID-10",
+    "conduct": "Conduta",
+    "anamnesisPlaceholder": "Queixa principal, história da doença atual...",
+    "physicalExamPlaceholder": "Achados do exame físico, sinais vitais...",
+    "hypothesisPlaceholder": "Ex.: Hipertensão arterial sistêmica",
+    "conductPlaceholder": "Conduta, prescrições, orientações e retorno...",
+    "save": "Salvar evolução",
+    "saved": "Evolução salva com sucesso",
+    "draftHint": "Rascunho salvo automaticamente.",
+    "errors": {
+      "anamnesis": "Informe a anamnese",
+      "hypothesis": "Informe a hipótese diagnóstica",
+      "conduct": "Informe a conduta"
+    }
+  },
+  "vitals": {
+    "bloodPressure": "Pressão",
+    "heartRate": "Freq. cardíaca",
+    "temperature": "Temperatura",
+    "oxygen": "Saturação",
+    "weight": "Peso",
+    "bmi": "IMC"
+  },
+  "prescriptions": {
+    "title": "Prescrições",
+    "subtitle": "Histórico de prescrições e nova prescrição.",
+    "new": "Nova prescrição",
+    "newTitle": "Nova prescrição",
+    "created": "Prescrição criada com sucesso",
+    "empty": "Nenhuma prescrição",
+    "emptyDesc": "As prescrições emitidas aparecerão aqui.",
+    "searchPlaceholder": "Buscar por paciente ou medicamento",
+    "selectPrompt": "Selecione uma prescrição",
+    "openRecord": "ver prontuário",
+    "print": "Imprimir",
+    "addDrug": "Adicionar medicamento",
+    "drugCount": "{count} medicamentos",
+    "forPatient": "Nova prescrição para:",
+    "fields": {
+      "drug": "Medicamento",
+      "dosage": "Posologia",
+      "duration": "Duração",
+      "notes": "Observações",
+      "notesPlaceholder": "Orientações adicionais ao paciente..."
+    },
+    "errors": {
+      "empty": "Adicione ao menos um medicamento"
+    }
+  },
+  "exams": {
+    "title": "Exames",
+    "subtitle": "Exames solicitados e resultados.",
+    "request": "Solicitar exame",
+    "requestTitle": "Solicitar exame",
+    "resultTitle": "Anexar resultado",
+    "requested_": "Exame solicitado",
+    "resultAdded": "Resultado anexado com sucesso",
+    "empty": "Nenhum exame",
+    "emptyDesc": "Os exames solicitados e resultados aparecerão aqui.",
+    "addResult": "Anexar resultado",
+    "markCollected": "Marcar como coletado",
+    "attachment": "Anexo",
+    "statuses": {
+      "requested": "Solicitado",
+      "collected": "Coletado",
+      "result": "Resultado"
+    },
+    "categories": {
+      "laboratory": "Laboratorial",
+      "imaging": "Imagem"
+    },
+    "columns": {
+      "patient": "Paciente",
+      "exam": "Exame",
+      "date": "Data",
+      "status": "Status"
+    },
+    "filters": {
+      "allStatuses": "Todos os status",
+      "allCategories": "Todas as categorias"
+    },
+    "fields": {
+      "name": "Nome do exame",
+      "category": "Categoria",
+      "result": "Resultado",
+      "resultPlaceholder": "Descreva o resultado do exame...",
+      "attachHint": "Arraste um arquivo ou clique para anexar (simulado)"
+    },
+    "errors": {
+      "name": "Informe o nome do exame",
+      "result": "Informe o resultado"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Gerencie seu perfil, a clínica e as notificações.",
+    "tabs": {
+      "profile": "Perfil",
+      "clinic": "Clínica",
+      "notifications": "Notificações"
+    },
+    "profile": {
+      "name": "Nome",
+      "email": "E-mail",
+      "crm": "CRM",
+      "role": "Função",
+      "changePhoto": "Alterar foto",
+      "save": "Salvar alterações",
+      "saved": "Perfil atualizado"
+    },
+    "clinic": {
+      "name": "Nome da clínica",
+      "cnpj": "CNPJ",
+      "phone": "Telefone",
+      "address": "Endereço",
+      "saved": "Dados da clínica atualizados"
+    },
+    "notifications": {
+      "appointments": "Consultas",
+      "appointmentsDesc": "Avisos de novas consultas e cancelamentos.",
+      "examResults": "Resultados de exames",
+      "examResultsDesc": "Notificar quando um resultado ficar disponível.",
+      "telemedicine": "Telemedicina",
+      "telemedicineDesc": "Lembretes de teleconsultas agendadas.",
+      "email": "Notificações por e-mail",
+      "emailDesc": "Receba resumos e alertas no seu e-mail.",
+      "saved": "Preferências salvas"
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "desc": "A página que você procura não existe ou foi movida.",
+    "home": "Voltar ao início",
+    "dashboard": "Ir ao painel"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Utilizamos cookies para melhorar sua experiência e analisar o tráfego.",
+    "policy": "Política de Privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  }
+}
